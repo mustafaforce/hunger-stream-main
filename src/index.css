@@ -1,0 +1,146 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Food Ordering Platform Design System 
+Modern, appetizing design with warm colors and professional interface
+*/
+
+@layer base {
+  :root {
+    /* Base colors - warm, neutral foundation */
+    --background: 0 0% 99%;
+    --foreground: 24 10% 10%;
+
+    /* Card components */
+    --card: 0 0% 100%;
+    --card-foreground: 24 10% 10%;
+
+    /* Popover components */
+    --popover: 0 0% 100%;
+    --popover-foreground: 24 10% 10%;
+
+    /* Primary brand colors - warm orange for food/appetite */
+    --primary: 24 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 24 100% 45%;
+    --primary-light: 24 100% 96%;
+
+    /* Secondary colors - fresh green for healthy/fresh */
+    --secondary: 150 60% 50%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-hover: 150 60% 45%;
+    --secondary-light: 150 60% 96%;
+
+    /* Muted colors for subtle elements */
+    --muted: 24 20% 96%;
+    --muted-foreground: 24 10% 45%;
+
+    /* Accent colors */
+    --accent: 45 100% 55%;
+    --accent-foreground: 24 10% 10%;
+
+    /* Status colors */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 150 60% 50%;
+    --warning: 45 100% 55%;
+
+    /* Interactive elements */
+    --border: 24 20% 90%;
+    --input: 24 20% 96%;
+    --ring: 24 100% 50%;
+
+    /* Food ordering specific colors */
+    --restaurant-card: 0 0% 100%;
+    --restaurant-card-hover: 24 50% 98%;
+    --rating-star: 45 100% 55%;
+    --order-status-pending: 45 100% 55%;
+    --order-status-confirmed: 150 60% 50%;
+    --order-status-preparing: 24 100% 50%;
+    --order-status-ready: 150 60% 50%;
+    --order-status-delivered: 150 80% 40%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(24 100% 50%), hsl(24 100% 60%));
+    --gradient-secondary: linear-gradient(135deg, hsl(150 60% 50%), hsl(150 60% 60%));
+    --gradient-hero: linear-gradient(135deg, hsl(24 100% 96%) 0%, hsl(150 60% 96%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%) 0%, hsl(24 20% 98%) 100%);
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(24 10% 10% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(24 10% 10% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(24 10% 10% / 0.1);
+    --shadow-card: 0 4px 12px hsl(24 10% 10% / 0.08);
+    --shadow-restaurant: 0 8px 25px hsl(24 10% 10% / 0.12);
+
+    /* Border radius */
+    --radius: 0.5rem;
+    --radius-lg: 1rem;
+    --radius-xl: 1.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
